@@ -34,16 +34,16 @@ HoodLoader2 is a bootloader to reprogram the ATmega16U2.
 
 ### Upload the Sketches
 1. exit iCUE and make sure it's not running in the background
-1. open File menu->Examples->Corsair Lighting Protocol->HoodLoader2UnoMegaController in Arduino IDE
+1. open the .ino file in the IDE that you downloaded earlier
 1. select Tools->Board->HoodLoader2 Uno/Mega 2560
 1. select the COM port of your Arduino
-1. Hit upload to upload the `HoodLoader2UnoMegaController` to the IO MCU
+1. Hit upload to upload the `HoodLoader2CLPUnoMegaController_NonAddressable` to the IO MCU
 1. open File menu->Examples->Corsair Lighting Protocol->HoodLoader2CLPBridge
 1. select Tools->Board->CLP HoodLoader2 16u2
 1. select Tools->Device->Lighting Node PRO
 1. select the COM port of your Arduino, this could have changed since you uploaded the other sketch
 1. Hit upload to upload `HoodLoader2CLPBridge` to the 16u2
-1. open iCUE
+1. open iCUE or SignalRGB
 
 ### Troubleshooting
 #### Upload problem?
