@@ -30,7 +30,7 @@ HoodLoader2 is a bootloader to reprogram the ATmega16U2.
 1. Verify the boards are installed correctly.
    `HoodLoader2 Boards` and `Corsair Lighting Protocol Boards` must both be installed as shown in the screenshot.
 
-   ![verify boards installation](images/verify-boards-installation.png)
+   ![Verify Board Installation](https://github.com/SpaceYetiStudios/CLP_Non_Addressable/blob/e780ad9066482fd1bdc5fee0890baa64a675a242/images/verify-boards-installation.png)
 
 ### Upload the Sketches
 1. exit iCUE and make sure it's not running in the background
