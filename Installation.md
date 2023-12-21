@@ -1,3 +1,8 @@
+The original version of this file is from the Corsair Lighting Protocol GitHub project.
+***
+
+
+
 Arduino Uno and Arduino Mega are based on an **ATmega328** and **ATmega16U2**, yes two microcontrollers on one board. The ATmega328 does not handle the USB communication on the Arduino boards, the ATmega16U2 handles the communication. The sketch you upload is uploaded to the ATmega328, so you can't change what the ATmega16U2 is doing. But that is important for the Corsair Lighting Protocol library. The library needs control over the USB communication in such a way that:
  1. VID and PID can be changed
  2. A new USB Endpoint can be defined
